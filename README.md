@@ -4,6 +4,10 @@ Plateforme web d'apprentissage du code, sur un thème spatial rétro (pixel-art)
 L'apprenant progresse dans des cursus, écrit du code dans un éditeur intégré, le
 fait **valider en direct**, et gagne de l'XP et des badges au fil des missions.
 
+**Site en ligne : [www.laforgeducode.fr](https://www.laforgeducode.fr)** — le
+[cursus HTML](https://www.laforgeducode.fr/learn/html) s'essaie sans compte, et le
+[Codex](https://www.laforgeducode.fr/codex) présente l'univers de la Coalition Nebula.
+
 > Projet fil rouge — application Next.js full-stack.
 
 ---
