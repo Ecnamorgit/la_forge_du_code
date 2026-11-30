@@ -8,7 +8,7 @@ import PixelImage from "@/components/ui/PixelImage";
 import PublicHeader from "@/components/ui/PublicHeader";
 import TrackLandingView from "@/components/ui/TrackLandingView";
 import TrialCtaLink from "@/components/ui/TrialCtaLink";
-import { buildHomeJsonLd, HOME_TITLE, serializeJsonLd, SITE_DESCRIPTION, siteUrl } from "@/lib/seo";
+import { buildHomeJsonLd, HOME_TITLE, serializeJsonLd, OTHER_COURSES_COUNT, SITE_DESCRIPTION, siteUrl } from "@/lib/seo";
 
 // Canonical URLs resolve against `metadataBase` (APP_URL): copies served on
 // another host point search engines back to the site.
@@ -113,7 +113,7 @@ export default function LandingPage() {
 
           <p className="mb-3 max-w-2xl font-body text-base leading-relaxed text-nebula-text-secondary sm:text-lg lg:text-xl">
             Apprends à coder dans un univers spatial où chaque chapitre est une
-            mission. HTML, CSS, JavaScript, React et 10 autres cursus — débloque
+            mission. HTML, CSS, JavaScript, React et {OTHER_COURSES_COUNT} autres cursus — débloque
             tes protocoles et construis ta station orbitale.
           </p>
           <p className="mb-10 font-tech text-[10px] uppercase tracking-[0.35em] text-nebula-text-dim sm:text-xs sm:tracking-[0.4em]">
