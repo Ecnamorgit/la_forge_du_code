@@ -3,10 +3,14 @@
  * structured data (JSON-LD) and the images listed in the sitemap.
  */
 
+import { COURSES_CATALOG } from "./courses-catalog";
+
 export const SITE_NAME = "La Forge du Code";
 
-export const SITE_DESCRIPTION =
-  "Apprends à coder dans un univers spatial où chaque chapitre est une mission. HTML, CSS, JavaScript, React et 10 autres cursus.";
+/** Courses besides the four named in the description (HTML, CSS, JS, React). */
+export const OTHER_COURSES_COUNT = COURSES_CATALOG.length - 4;
+
+export const SITE_DESCRIPTION = `Apprends à coder dans un univers spatial où chaque chapitre est une mission. HTML, CSS, JavaScript, React et ${OTHER_COURSES_COUNT} autres cursus.`;
 
 /**
  * Title of the landing page: the name people search for, then the words they

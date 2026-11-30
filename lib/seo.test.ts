@@ -5,7 +5,8 @@ import { describe, expect, it } from "vitest";
 
 import sitemap from "@/app/sitemap";
 
-import { buildChapterHeading, buildChapterTitle, buildCourseJsonLd, buildCourseTitle, buildHomeJsonLd, HOME_IMAGES, isSiteOrigin, LOGO_IMAGE, serializeJsonLd } from "./seo";
+import { COURSES_CATALOG } from "./courses-catalog";
+import { buildChapterHeading, buildChapterTitle, buildCourseJsonLd, buildCourseTitle, buildHomeJsonLd, HOME_IMAGES, isSiteOrigin, LOGO_IMAGE, OTHER_COURSES_COUNT, serializeJsonLd, SITE_DESCRIPTION } from "./seo";
 
 const PUBLIC_DIR = path.join(__dirname, "..", "public");
 
@@ -137,5 +138,16 @@ describe("buildCourseJsonLd", () => {
       "https://laforgeducode.fr/learn/html",
     ]);
     expect(breadcrumb.itemListElement.map((i) => i.position)).toEqual([1, 2]);
+  });
+});
+
+describe("SITE_DESCRIPTION", () => {
+  it("counts the courses beyond the four it names from the catalog", () => {
+    expect(OTHER_COURSES_COUNT).toBe(COURSES_CATALOG.length - 4);
+    expect(SITE_DESCRIPTION).toContain(`React et ${OTHER_COURSES_COUNT} autres cursus`);
+  });
+
+  it("stays within the 50-160 character range for meta descriptions", () => {
+    expect(SITE_DESCRIPTION.length).toBeLessThanOrEqual(160);
   });
 });
